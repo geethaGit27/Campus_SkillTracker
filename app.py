@@ -17,6 +17,27 @@ st.set_page_config(
     page_icon="🎓",
     layout="wide"
 )
+from ui import apply_theme, show_branding
+
+apply_theme()
+show_branding()
+
+from pathlib import Path
+import streamlit as st
+
+# Load custom CSS
+def load_custom_css():
+    css_path = Path(__file__).parent / "style.css"
+
+    if css_path.exists():
+        with open(css_path, "r", encoding="utf-8") as file:
+            st.markdown(
+                f"<style>{file.read()}</style>",
+                unsafe_allow_html=True
+            )
+
+load_custom_css()
+
 
 # Initialize database
 initialize_database()

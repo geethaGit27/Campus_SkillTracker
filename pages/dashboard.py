@@ -13,7 +13,10 @@ st.set_page_config(
     page_icon="📊",
     layout="wide"
 )
+from ui import apply_theme, show_branding
 
+apply_theme()
+show_branding()
 st.title("📊 Campus SkillTrack Dashboard")
 st.caption("Campus-wide skill development and assessment monitoring")
 

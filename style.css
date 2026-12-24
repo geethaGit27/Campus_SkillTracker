@@ -1,0 +1,113 @@
+
+/* =================================
+   CAMPUS SKILLTRACK - NAVY THEME
+   ================================= */
+
+.stApp {
+    background-color: #F8FAFC;
+    color: #172554;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 1.8rem;
+    padding-bottom: 2rem;
+    max-width: 1450px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #172554 0%, #1E3A8A 100%);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"] button {
+    border-radius: 8px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #172554 !important;
+    font-weight: 700 !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.55rem 1.2rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #172554;
+    color: white;
+    border: none;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+}
+
+/* Data tables */
+.stDataFrame {
+    border: 1px solid #DCE4F0;
+    border-radius: 10px;
+}
+
+/* Metrics */
+div[data-testid="stMetric"] {
+    background: white;
+    border: 1px solid #E2E8F0;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(23, 37, 84, 0.05);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748B;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #172554;
+    font-weight: 700;
+}
+
+/* Alerts and containers */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 12px;
+}
+
+/* Links */
+a {
+    color: #2563EB !important;
+}
+
+/* Tabs */
+button[data-baseweb="tab"] {
+    font-weight: 600;
+}
+
+/* Footer */
+.skilltrack-footer {
+    text-align: center;
+    color: #64748B;
+    font-size: 12px;
+    padding: 20px 0;
+    border-top: 1px solid #E2E8F0;
+    margin-top: 30px;
+}

@@ -2,7 +2,15 @@
 # --------------------------------------------------
 # STUDENT-WISE MANUAL MARKS ENTRY
 # --------------------------------------------------
+import streamlit as st
+import pandas as pd
 
+st.set_page_config(
+    page_title="Student Marks Entry",
+    layout="wide"
+)
+
+st.header("3. Student-wise Marks Entry")
 st.header("3. Student-wise Marks Entry")
 
 st.info(
